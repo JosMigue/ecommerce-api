@@ -1,0 +1,33 @@
+{
+  "name": "ecommerce",
+  "version": "1.0.0",
+  "description": "Ecommerce api for products, users and checkouts",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JosMigue/ecommerce-api.git"
+  },
+  "keywords": [
+    "E-commerce"
+  ],
+  "author": "JosMigue",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JosMigue/ecommerce-api/issues"
+  },
+  "homepage": "https://github.com/JosMigue/ecommerce-api#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.1"
+  }
+}
